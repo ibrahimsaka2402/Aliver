@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Alıver",
+    "slug": "aliver",
+    "scheme": "aliver",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#418E7A"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.aliver.app"
+    },
+    "android": {
+      "package": "com.aliver.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#418E7A",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Alıver, yakınındaki dükkânları göstermek için konumunu kullanır."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Alıver, dükkân ve ürün fotoğrafı yüklemek için galerine erişir."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#418E7A"
+        }
+      ]
+    ]
+  }
+}
